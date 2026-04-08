@@ -14,11 +14,6 @@ The dashboard prioritizes governance clarity over decorative visuals, focusing o
    ```bash
    streamlit run app.py
    ```
-3. (Optional) If you don't have the template file, run the mock data generator:
-   ```bash
-   python generate_mock_data.py
-   ```
-
 ## Diagnostic Panels
 1. **Revenue Quality**: KPI cards and composition charts showing Earned vs. Non-earned revenue (Grants/Transfers).
 2. **Surplus Engine**: A waterfall chart showing the bridge from Reported Turnover to Operating Surplus.
